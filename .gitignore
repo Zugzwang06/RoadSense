@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+outputs/
+.DS_Store
+.env
+.pytest_cache/
+# keep videos out of git (large); the folder itself is tracked via .gitkeep
+data/sample_videos/*
+!data/sample_videos/.gitkeep
